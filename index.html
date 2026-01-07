@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link
+      rel="shortcut icon"
+      href="assests/weatherFavicon.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="heading">Weather App</h1>
+      <div class="search-city">
+        <input class="city-input" type="text" placeholder="Search City" />
+        <button class="search-button">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+      </div>
+      <div class="weather-info" style="display: none;">
+
+        <div class="location-date">
+            <div class="location">
+          <span class="material-symbols-outlined">location_on</span>
+          <h2 class="city-name">Pune</h2>
+        </div>
+        <h2 class="date">Thu, 18 Dec</h2>
+        </div>
+      
+        <div class="temperature-info">
+        <img class="weather-icon" src="assests/clouds.svg" alt="Weather Icon" />
+        <h2 class="temperature">25°C</h2>
+        <h2 class="weather-description">Sunfafhafny</h2>
+        </div>
+        <div class="weather-summary">
+        <div class="humidity">
+            <span class="material-symbols-outlined"> water_drop </span>
+            <h3 class="humidity-txt">Humidity</h3>
+            <h3 class="humidity-value">60%</h3>        
+        </div>
+        <div class="air">    
+            <span class="material-symbols-outlined"> air </span>
+            <h3 class="wind-txt">Wind Speed </h3>
+            <h3 class="wind-value">5 M/S</h3>
+        </div>
+        </div>
+      </div>
+
+      <div class="search-city-msg">
+        <h1 class="message-heading"> Search City  </h1>
+        <p class="message-txt"> Please enter a city name to get the weather information. </p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
